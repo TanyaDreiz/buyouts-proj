@@ -9,6 +9,11 @@ library(ggplot2)
 library(here)
 library(purrr)
 library(tidycensus)
+library(ggrepel)
+library(ggridges)
+library(patchwork)
+library(scales)
+
 
 # Disable scientific notation
 options(scipen = 999)
